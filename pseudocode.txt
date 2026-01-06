@@ -1,0 +1,45 @@
+Mulai
+    Deklarasi:
+        integer jumlah
+        integer i
+        string nama[]
+        real tugas[], uts[], uas[], nilaiAkhir[]
+        char grade[]
+
+    Tampilkan judul program
+    Input jumlah mahasiswa
+
+    Untuk i ← 0 sampai jumlah-1 lakukan
+        Input nama[i]
+        Input tugas[i]
+        Input uts[i]
+        Input uas[i]
+
+        nilaiAkhir[i] ← (0.3 × tugas[i]) + (0.3 × uts[i]) + (0.4 × uas[i])
+
+        Jika nilaiAkhir[i] ≥ 85 maka
+            grade[i] ← 'A'
+        Jika tidak dan nilaiAkhir[i] ≥ 75 maka
+            grade[i] ← 'B'
+        Jika tidak dan nilaiAkhir[i] ≥ 65 maka
+            grade[i] ← 'C'
+        Jika tidak dan nilaiAkhir[i] ≥ 50 maka
+            grade[i] ← 'D'
+        Jika tidak
+            grade[i] ← 'E'
+        EndIf
+    EndFor
+
+    Tampilkan header hasil penilaian
+
+    Untuk i ← 0 sampai jumlah-1 lakukan
+        Tampilkan nama[i], nilaiAkhir[i], grade[i]
+
+        Jika grade[i] = 'A' atau 'B' atau 'C' maka
+            Tampilkan "LULUS"
+        Jika tidak
+            Tampilkan "TIDAK LULUS"
+        EndIf
+    EndFor
+
+Selesai
